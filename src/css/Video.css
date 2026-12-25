@@ -1,0 +1,43 @@
+
+.seccion-video {
+  width: 100%;
+  min-height: 750px;
+  background-color: #080807;
+  padding: 30px 5%;
+}
+
+/* CONTENEDOR DEL VIDEO */
+.video-contenedor {
+  width: 100%;
+  height: 660px;
+
+  border: 1px solid #d6b85c;
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  box-shadow: 0 0 15px rgba(214, 184, 92, 0.15);
+}
+
+/* VIDEO */
+.video-contenedor video {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  background-color: black;
+}
+
+/* CELULARES */
+@media (max-width: 768px) {
+
+  .seccion-video {
+    min-height: auto;
+    padding: 25px 15px;
+  }
+
+  .video-contenedor {
+    height: 350px;
+  }
+
+}

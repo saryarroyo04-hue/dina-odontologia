@@ -1,0 +1,101 @@
+
+.detalle-procedimiento {
+  background-color: #080807;
+  color: white;
+  padding: 60px 5%;
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  height: 1000px;
+}
+
+/* INFORMACION */
+.informacion-procedimiento {
+  width: 60%;
+}
+
+.informacion-procedimiento > p:first-child {
+  color: #d6b85c;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.informacion-procedimiento h1 {
+  font-size: 55px;
+  font-family: Georgia, serif;
+}
+
+.linea-detalle {
+  width: 75px;
+  height: 2px;
+  background-color: #d6b85c;
+  margin-bottom: 40px;
+}
+
+.informacion-procedimiento h2 {
+  color: #d6b85c;
+  font-size: 20px;
+}
+
+.informacion-procedimiento > p:last-child {
+  color: #ccc;
+  line-height: 2;
+}
+
+/* CONTACTO */
+.contacto-procedimiento {
+  width: 35%;
+  border: 1px solid #55451e;
+  padding: 30px;
+  border-radius: 12px;
+  height: fit-content;
+}
+
+.contacto-procedimiento span {
+  color: #d6b85c;
+}
+
+.contacto-procedimiento h2 {
+  font-family: Georgia, serif;
+  font-size: 27px;
+}
+
+.contacto-procedimiento p {
+  color: #bbb;
+  line-height: 1.8;
+}
+
+.contacto-procedimiento a {
+  display: block;
+  text-decoration: none;
+  text-align: center;
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 30px;
+  background-color: #c99d36;
+  color: black;
+  font-size: 12px;
+}
+
+/* CELULAR */
+@media (max-width: 768px) {
+
+  .detalle-procedimiento {
+    flex-direction: column;
+    padding: 35px 20px;
+    gap: 30px;
+  }
+
+  .informacion-procedimiento {
+    width: 100%;
+  }
+
+  .informacion-procedimiento h1 {
+    font-size: 38px;
+  }
+
+  .contacto-procedimiento {
+    width: auto;
+  }
+
+}

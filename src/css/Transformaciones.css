@@ -1,0 +1,69 @@
+.transformaciones {
+  background-color: #080807;
+  padding: 40px 5%;
+}
+
+
+.titulo-transformaciones {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.titulo-transformaciones p {
+  color: #d6b85c;
+  font-size: 10px;
+ 
+}
+
+.titulo-transformaciones h1 {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 45px;
+}
+
+.titulo-transformaciones span {
+  color: #d6b85c;
+}
+
+
+.videos {
+  display: flex;
+  gap: 20px;
+}
+
+
+.video {
+  width: 33%;
+  height: 430px;
+  border: 1px solid #d6b85c;
+  border-radius: 12px;
+}
+
+
+.video video {
+  width: 100%;
+  height: 100%;
+}
+
+
+@media (max-width: 768px) {
+
+  .transformaciones {
+    padding: 30px 15px;
+  }
+
+  .titulo-transformaciones h1 {
+    font-size: 29px;
+  }
+
+  .videos {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .video {
+    width: 100%;
+    height: 230px;
+  }
+
+}

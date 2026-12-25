@@ -1,0 +1,110 @@
+.procedimientos {
+  background-color: #080807;
+  padding: 40px 6%;
+  color: white;
+}
+
+.titulo-procedimientos p {
+  color: #d6b85c;
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+
+.titulo-procedimientos h1 {
+  font-size: 42px;
+  font-family: Georgia;
+  font-weight: normal;
+}
+
+.titulo-procedimientos h1 span {
+  color: #d6b85c;
+}
+
+.linea-dorada {
+  width: 60px;
+  height: 2px;
+  background-color: #d6b85c;
+  margin-top: 15px;
+  margin-bottom: 35px;
+}
+
+
+.contenedor-tarjetas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+
+.tarjeta {
+  background-color: #10100f;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+
+.tarjeta-superior {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #333;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.tarjeta-superior p {
+  color: #c5b77e;
+  font-size: 10px;
+}
+
+.tarjeta-superior span {
+  color: #d6b85c;
+}
+
+
+.tarjeta h2 {
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+
+.descripcion-tarjeta {
+  color: #c2c0bb;
+  font-size: 14px;
+  line-height: 25px;
+  margin-bottom: 20px;
+}
+
+
+.tarjeta a {
+  color: #d6b85c;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+
+.tarjeta-grande {
+  grid-column: span 2;
+}
+
+
+@media (max-width: 768px) {
+
+  .contenedor-tarjetas {
+    grid-template-columns: 1fr;
+  }
+
+  .tarjeta-grande {
+    grid-column: span 1;
+  }
+
+  .titulo-procedimientos h1 {
+    font-size: 30px;
+  }
+
+}
+
+html {
+  scroll-behavior: smooth;
+}

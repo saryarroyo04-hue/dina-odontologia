@@ -1,0 +1,86 @@
+.navbar {
+  background-color: #080807;
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  border-bottom: 1px solid #d6b85c;
+}
+
+.opciones-menu {
+  display: flex;
+  gap: 45px;
+}
+
+.opciones-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.boton-menu {
+  display: none;
+}
+
+
+@media (max-width: 768px) {
+
+  .navbar {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 0;
+    border: none;
+    z-index: 100;
+  }
+
+
+  .boton-menu {
+    display: block;
+    background-color: #080807;
+    color: #d6b85c;
+    border-radius: 12px;
+    width: 45px;
+    height: 45px;
+    font-size: 27px;
+    cursor: pointer;
+    border: none;
+  }
+
+  
+  .opciones-menu {
+    display: none;
+    position: absolute;
+    top: 55px;
+    right: -10px;
+    width: 400px;
+    background-color: #080807;
+    flex-direction: column;
+    gap: 0;
+    padding: 10px 15px 18px;
+    border-bottom: 1px solid #d6b85c;
+  }
+
+  .opciones-menu.activo {
+    display: flex;
+  }
+
+ 
+  .opciones-menu a {
+    padding: 16px 5px;
+    font-size: 12px;
+    font-weight: bold;
+    border-bottom: 1px solid #292929;
+  }
+
+
+  .opciones-menu .boton-agenda-menu {
+    color: black;
+    background-color: #c5972f;
+    text-align: center;
+    border-radius: 30px;
+    margin-top: 12px;
+    padding: 13px;
+    border: none;
+  }
+
+}

@@ -1,0 +1,156 @@
+
+.seccion-cita {
+  background-color: #080807;
+  padding: 40px;
+}
+
+.contenedor-cita {
+  border: 2px solid #cba33d;
+  border-radius: 25px;
+  padding: 40px;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+/* FORMULARIO */
+
+.formulario-cita {
+  width: 55%;
+}
+
+.titulo-cita {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.titulo-cita span {
+  color: #d6b85c;
+  font-size: 40px;
+}
+
+.titulo-cita h2 {
+  color: white;
+  font-size: 28px;
+  margin: 0;
+}
+
+.titulo-cita p {
+  color: #ccc;
+  font-size: 13px;
+}
+
+.campos-cita {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.campos-cita input {
+  background-color: #151513;
+  border: 1px solid #555;
+  border-radius: 30px;
+  padding: 14px;
+  color: white;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.campos-cita input::placeholder {
+  color: #ccc;
+}
+
+.campos-cita input:focus {
+  outline: none;
+  border-color: #d6b85c;
+}
+
+.formulario-cita button {
+  background: linear-gradient(to right, #f6df85, #c28b18);
+  border: none;
+  border-radius: 30px;
+  padding: 15px 35px;
+  margin-top: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.aviso-cita {
+  color: #888;
+  font-size: 11px;
+}
+
+/* MAPA */
+
+.mapa-cita {
+  width: 45%;
+  height: 340px;
+  position: relative;
+}
+
+.mapa-cita iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 18px;
+}
+
+.mapa-cita a {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background: linear-gradient(to right, #f6df85, #c28b18);
+  color: black;
+  padding: 13px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* CELULARES */
+
+@media (max-width: 768px) {
+
+  .seccion-cita {
+    padding: 20px 12px;
+  }
+
+  .contenedor-cita {
+    flex-direction: column;
+    padding: 20px 15px;
+    gap: 25px;
+  }
+
+  .formulario-cita {
+    width: 100%;
+  }
+
+  .titulo-cita h2 {
+    font-size: 23px;
+  }
+
+  .titulo-cita p {
+    line-height: 1.5;
+  }
+
+  .campos-cita {
+    grid-template-columns: 1fr;
+  }
+
+  .campos-cita input {
+    padding: 15px;
+  }
+
+  .formulario-cita button {
+    width: 100%;
+  }
+
+  .mapa-cita {
+    width: 100%;
+    height: 280px;
+  }
+
+}
